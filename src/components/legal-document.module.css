@@ -66,3 +66,6 @@
 .page { --paper: #24170f; --card: #322218; --ink: #fff0da; --muted: #dec7ad; --line: #5c4330; --accent: #f5c978; --tile: #4a3120; }
 }
 @media (prefers-reduced-motion: reduce) { :global(html):has(.page) { scroll-behavior: auto; } }
+.credit { flex: 1 0 auto; align-self: center; color: var(--muted); margin: 0; font-size: .85rem; line-height: 1.5; }
+.footer .credit a { display: inline; padding: 0; background: none; border: 0; border-radius: 0; color: var(--accent); font-size: inherit; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 760px) { .credit { flex-basis: 100%; } }

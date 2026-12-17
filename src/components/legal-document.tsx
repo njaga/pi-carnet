@@ -56,12 +56,13 @@ export function LegalDocument({ kind, title, description, highlights, sections }
           </div>
         </div>
         <footer className={styles.footer}>
+          <p className={styles.credit}>Développé par <a href="https://ndiagandiaye.com">Ndiaga Ndiaye</a></p>
           <Link href={privacy ? "/terms" : "/privacy"}>
             {privacy ? <FileText size={19} aria-hidden="true" /> : <Fingerprint size={19} aria-hidden="true" />}
             {privacy ? "Conditions d’utilisation" : "Politique de confidentialité"}
             <ArrowUpRight size={15} aria-hidden="true" />
           </Link>
-          <a href="mailto:contact@ndiagandiaye.com"><Mail size={19} aria-hidden="true" /> Contacter Pi Links</a>
+          <a href="mailto:contact@ndiagandiaye.com"><Mail size={19} aria-hidden="true" /> Contacter Ndiaga</a>
         </footer>
       </main>
     </div>
