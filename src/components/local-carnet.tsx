@@ -315,7 +315,7 @@ export function LocalCarnet() {
   if(gate && guard)return <Gate verifier={guard} onOpen={enter}/>;
   return (
     <div className="pl-app">
-      <header className="pl-top"><div><Image src="/icon.svg?v=4" alt="" width={40} height={40} priority unoptimized/><strong>PI CARNET</strong></div><span><ShieldCheck size={15} aria-hidden="true"/> Sur cet appareil</span></header>
+      <header className="pl-top"><div><Image src="/icon.svg?v=5" alt="" width={40} height={40} priority unoptimized/><strong>PI CARNET</strong></div><span><ShieldCheck size={15} aria-hidden="true"/> Sur cet appareil</span></header>
       <main ref={motionScope} className="pl-main" id="contenu">
         <header className="pl-heading">
           <div><p>Carnet de paiement</p><h1>{view === "own" ? "Mes codes" : view === "contact" ? "Mon carnet" : "Réglages"}</h1></div>

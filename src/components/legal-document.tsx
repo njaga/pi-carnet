@@ -21,7 +21,7 @@ export function LegalDocument({ kind, title, description, highlights, sections }
     <div className={styles.page}>
       <header className={styles.header}>
         <Link className={styles.brand} href="/" aria-label="PI CARNET, accueil">
-          <Image src="/icon.svg?v=4" width={34} height={34} alt="" unoptimized />
+          <Image src="/icon.svg?v=5" width={34} height={34} alt="" unoptimized />
           <span>PI CARNET</span>
         </Link>
         <Link className={styles.back} href="/"><ArrowLeft size={16} aria-hidden="true" /> Retour au carnet</Link>

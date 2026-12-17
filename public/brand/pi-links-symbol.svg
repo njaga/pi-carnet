@@ -1,10 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="PI CARNET">
-  <rect x="1" y="1" width="62" height="62" rx="16" fill="#FFF2D8" stroke="#E8CB94" stroke-width="1"/>
-  <g fill="none" stroke="#512C16" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M10.7 24.7c2.1-5.9 10.6-9.2 21.3-3.4 10.7-5.8 19.2-2.5 21.3 3.4" stroke-width="4.6"/>
-    <path d="M17.7 20v17.2c0 5.9-1.4 8.2-4.8 8.4M46.3 20v17.2c0 5.9 1.4 8.2 4.8 8.4" stroke-width="4.9"/>
-    <path d="M13.3 45.8c3.2 2.4 9.2-6 18.7.5 9.5-6.5 15.5 1.9 18.7-.5" stroke-width="3.4"/>
-    <path d="M32 22.1v23.5" stroke-width="1.9"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="88" viewBox="0 0 88 88" role="img" aria-label="PI CARNET : carte QR dorée">
+  <defs>
+    <radialGradient id="tile" cx=".48" cy=".35" r=".75"><stop stop-color="#55402A"/><stop offset="1" stop-color="#2E1D13"/></radialGradient>
+    <linearGradient id="card" x2="1" y2="1"><stop stop-color="#FFD978"/><stop offset="1" stop-color="#F2BC55"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="86" height="86" rx="21" fill="url(#tile)" stroke="#634530" stroke-width="1.4"/>
+  <g transform="translate(0 10)">
+    <rect x="11" y="8" width="65" height="53" rx="14" transform="rotate(-8 43.5 34.5)" fill="#F0B054" fill-opacity=".10" stroke="#D99A4B" stroke-opacity=".48" stroke-dasharray="2.75 3.5"/>
+    <g transform="rotate(8 44 34)">
+      <rect x="17" y="17" width="55" height="39" rx="10" fill="#28150C" opacity=".32"/>
+      <rect x="17" y="15" width="55" height="39" rx="10" fill="url(#card)"/>
+      <rect x="17.5" y="15.5" width="54" height="38" rx="9.5" fill="none" stroke="#FFEDBC"/>
+      <rect x="24" y="22" width="24" height="24" rx="5" fill="#FFEBBC"/>
+      <path d="M29 27h5v5h-5zm9 0h5v5h-5zm-9 9h5v5h-5z" fill="#523418"/>
+      <path d="M38 36h2v2h-2zm3 3h2v2h-2z" fill="#82602F"/>
+      <path d="M53 28h12m-12 6h9m-9 6h7" fill="none" stroke="#62401C" stroke-width="2" stroke-linecap="round"/>
+    </g>
   </g>
-  <path d="M45 18c1.7.3 3.1.8 4.4 1.5v9.6c0 .3-.4.5-.7.2l-1.5-1.4-1.5 1.4c-.3.3-.7.1-.7-.2z" fill="#BB7819"/>
 </svg>

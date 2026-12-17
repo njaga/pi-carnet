@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: { default: appTitle, template: "%s | PI CARNET" },
   description: appDescription,
   applicationName: "PI CARNET",
-  icons: { icon: "/icon.svg?v=4", apple: "/apple-touch-icon.png?v=4" },
+  icons: { icon: "/icon.svg?v=5", apple: "/apple-touch-icon.png?v=5" },
 };
 export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover", themeColor: "#fbf7ef" };
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

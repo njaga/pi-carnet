@@ -1,6 +1,8 @@
-# PI CARNET (anciennement Pi Links)
+<img src="public/icon.svg" width="68" height="68" alt="Logo PI CARNET, carte QR dorée" />
 
-[Ouvrir PI CARNET](https://pi-links.ndiagandiaye.com/) · Carnet de codes de paiement et de QR pour le Sénégal et l’UEMOA.
+# PI CARNET
+
+Anciennement Pi Links. [Ouvrir PI CARNET](https://pi-links.ndiagandiaye.com/) · Carnet de codes de paiement et de QR pour le Sénégal et l’UEMOA.
 
 PI CARNET fonctionne **sans compte**. Les alias, contacts et images QR restent dans le navigateur de l’appareil. Pour changer de téléphone, exportez une sauvegarde chiffrée `.pilinks`, puis importez-la sur le nouvel appareil avec votre phrase secrète.
 
