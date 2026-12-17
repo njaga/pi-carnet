@@ -1,5 +1,6 @@
 "use client";
 
+import { legacyOrigin, primaryOrigin, legacyRecovery, newRecovery, projectGithub } from "@/lib/site-origin";
 import Image from "next/image";
 import { useCallback, useEffect, useRef, useState, type FormEvent } from "react";
 import { Archive, ArrowDownToLine, ArrowUpFromLine, BookUser, Camera, Check, BellRing, ShieldCheck, CircleHelp, Copy, Edit3, Github, ImagePlus, LockKeyhole, Plus, Search, Settings2, Share2, Star, Trash2, Wallet, X } from "lucide-react";
@@ -70,6 +71,8 @@ function QrCardMark() {
 }
 
 export function LocalCarnet() {
+  const [origin,setOrigin]=useState("");
+  const onLegacy=origin===legacyOrigin, onNew=origin===primaryOrigin;
   const [theme,setTheme]=useState<Theme>("system");
   function chooseTheme(t:Theme){setTheme(t);localStorage.setItem(THEME_KEY,t);}
   useEffect(()=>{
@@ -142,6 +145,7 @@ export function LocalCarnet() {
 
   useEffect(() => {
     registerOffline(); setNow(Date.now()); const tick=window.setInterval(()=>setNow(Date.now()),60000);
+    setOrigin(location.origin);
     if (new URL(location.href).searchParams.get("vue") === "reglages") setView("settings");
     try{
       const saved=localStorage.getItem(LOCK_KEY);const t=localStorage.getItem(THEME_KEY);if(isTheme(t))setTheme(t);
@@ -316,6 +320,11 @@ export function LocalCarnet() {
   return (
     <div className="pl-app">
       <header className="pl-top"><div><Image src="/icon.svg?v=5" alt="" width={40} height={40} priority unoptimized/><strong>PI CARNET</strong></div><span><ShieldCheck size={15} aria-hidden="true"/> Sur cet appareil</span></header>
+      {onLegacy && <aside className="pl-migration" aria-label="Changement d’adresse">
+        <strong>Vous êtes sur l’ancien carnet</strong>
+        <p>Si des codes y sont enregistrés, exportez une sauvegarde chiffrée dans Réglages. Gardez sa phrase secrète et importez le fichier à la nouvelle adresse. Désactivez les anciens rappels avant de les activer à nouveau.</p>
+        <div><button type="button" onClick={()=>setView("settings")}>Voir les réglages</button><a href={newRecovery}>Ouvrir le nouveau carnet</a></div>
+      </aside>}
       <main ref={motionScope} className="pl-main" id="contenu">
         <header className="pl-heading">
           <div><p>Carnet de paiement</p><h1>{view === "own" ? "Mes codes" : view === "contact" ? "Mon carnet" : "Réglages"}</h1></div>
@@ -360,8 +369,9 @@ export function LocalCarnet() {
         <aside className="pl-disclaimer"><CircleHelp size={17} aria-hidden="true"/><p><strong>PI CARNET n’effectue aucun paiement.</strong> Vérifiez toujours le bénéficiaire dans l’application de votre opérateur avant de valider.</p></aside>
       </main>
       <footer className="pl-credit">
+        {onNew && <a className="pl-credit-recovery" href={legacyRecovery}>Transférer un ancien carnet</a>}
         <span>Développé par <a href="https://ndiagandiaye.com">Ndiaga</a></span>
-        <a className="pl-credit-source" href="https://github.com/njaga/pi-links" aria-label="Code source de PI CARNET sur GitHub">
+        <a className="pl-credit-source" href={projectGithub} aria-label="Code source de PI CARNET sur GitHub">
           <Github size={16} aria-hidden="true"/>
         </a>
       </footer>

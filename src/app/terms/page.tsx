@@ -44,7 +44,7 @@ const sections: LegalSection[] = [
   {
     id: "licences", title: "Code source, marques et logos",
     content: <>
-      <p>Le <a href="https://github.com/njaga/pi-links">code source de PI CARNET</a> est publié sous licence MIT. Cette licence ne s’étend pas aux noms, logos, marques ou visuels des établissements tiers. Ils servent à faciliter l’identification d’un établissement ; leur présence ne signifie pas qu’il approuve ou recommande PI CARNET.</p>
+      <p>Le <a href="https://github.com/njaga/pi-carnet">code source de PI CARNET</a> est publié sous licence MIT. Cette licence ne s’étend pas aux noms, logos, marques ou visuels des établissements tiers. Ils servent à faciliter l’identification d’un établissement ; leur présence ne signifie pas qu’il approuve ou recommande PI CARNET.</p>
     </>,
   },
   {

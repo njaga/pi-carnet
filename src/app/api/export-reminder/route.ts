@@ -1,4 +1,5 @@
 import {NextResponse} from "next/server";
+import {isPiCarnetPushOrigin} from "@/lib/site-origin";
 import { reminderConfig, enroll, revise, cancel } from "../../../../scripts/reminder-store.cjs";
 export const runtime="nodejs";
 export const dynamic="force-dynamic";
@@ -7,7 +8,7 @@ export function GET(){return NextResponse.json({key:reminderConfig()?.publicKey?
 async function change(r:Request){
   const config=reminderConfig();
   if(!config)return NextResponse.json({ok:false}, {...opts,status:503});
-  if(r.headers.get("origin")!==config.origin || !r.headers.get("content-type")?.startsWith("application/json"))return NextResponse.json({ok:false},{...opts,status:403});
+  if(!isPiCarnetPushOrigin(r.headers.get("origin"),config.origin,r.headers.get("host")) || !r.headers.get("content-type")?.startsWith("application/json"))return NextResponse.json({ok:false},{...opts,status:403});
   const reader=r.body?.getReader();
   if(!reader)return NextResponse.json({ok:false},{...opts,status:400});
   const decoder=new TextDecoder();let data="",count=0;
