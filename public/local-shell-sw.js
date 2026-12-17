@@ -1,5 +1,5 @@
 /* Local interface only. No private records, files, or API responses are cached here. */
-const CACHE = "pi-links-local-shell-v11";
+const CACHE = "pi-links-local-shell-v12";
 self.addEventListener("install", event => {
   event.waitUntil(self.skipWaiting());
 });

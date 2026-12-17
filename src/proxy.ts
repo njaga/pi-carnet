@@ -7,12 +7,6 @@ export function proxy(request: NextRequest) {
   const host = request.headers.get("host")?.toLowerCase().split(":")[0] || request.nextUrl.hostname;
   const move = getLegacyMove(host, pathname, request.nextUrl.searchParams);
   if (!move) return NextResponse.next();
-  if ("recovery" in move) {
-    const response = NextResponse.next();
-    response.headers.set("X-Robots-Tag", "noindex, follow");
-    response.headers.set("Cache-Control", "private, no-store");
-    return response;
-  }
   const response = NextResponse.redirect(move.destination, move.status);
   if (move.status === 307) response.headers.set("Cache-Control", "no-store");
   return response;

@@ -6,10 +6,6 @@ Anciennement Pi Links. [Ouvrir PI CARNET](https://pi-carnet.ndiagandiaye.com/) �
 
 PI CARNET fonctionne **sans compte**. Les alias, contacts et images QR restent dans le navigateur de l’appareil. Pour changer de téléphone, exportez une sauvegarde chiffrée `.pilinks`, puis importez-la sur le nouvel appareil avec votre phrase secrète.
 
-## Changement d’adresse
-
-Le carnet est maintenant sur [pi-carnet.ndiagandiaye.com](https://pi-carnet.ndiagandiaye.com/). Les données locales ne traversent pas les domaines. Si votre carnet est encore à l’ancienne adresse, [ouvrez ses réglages](https://pi-links.ndiagandiaye.com/?ancien=1&vue=reglages), exportez un fichier chiffré et importez-le sur le nouveau site.
-
 ## Fonctionnalités
 
 - Enregistrer, rechercher et organiser ses codes avec des libellés, des étiquettes et des favoris.

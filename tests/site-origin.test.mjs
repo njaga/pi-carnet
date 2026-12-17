@@ -4,9 +4,9 @@ import { getLegacyMove, isPiCarnetPushOrigin, primaryOrigin, legacyOrigin } from
 
 const oldHost = new URL(legacyOrigin).hostname, newHost = new URL(primaryOrigin).hostname;
 
-test("old Pi Links homepage redirects, but the device can still export its old carnet", () => {
+test("old Pi Links addresses redirect, including the former recovery URL", () => {
   assert.deepEqual(getLegacyMove(oldHost, "/", new URLSearchParams("secret=not-forwarded")), { destination: primaryOrigin + "/", status: 307 });
-  assert.deepEqual(getLegacyMove(oldHost, "/", new URLSearchParams("ancien=1&vue=reglages")), { recovery: true });
+  assert.deepEqual(getLegacyMove(oldHost, "/", new URLSearchParams("ancien=1&vue=reglages")), { destination: primaryOrigin + "/?vue=reglages", status: 307 });
   assert.deepEqual(getLegacyMove(oldHost, "/privacy", new URLSearchParams()), { destination: primaryOrigin + "/privacy", status: 308 });
   assert.equal(getLegacyMove(newHost, "/", new URLSearchParams()), null);
   assert.equal(getLegacyMove(oldHost, "/api/export-reminder", new URLSearchParams()), null);

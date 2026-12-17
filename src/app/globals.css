@@ -486,9 +486,3 @@ html[data-pl-theme="dark"]{--pl-field:#30251d;--pl-field-border:#6b513b;--pl-fie
 .pl-credit .pl-credit-source{width:2rem;height:2rem;display:inline-grid;place-items:center;border:1px solid var(--pl-border);background:var(--pl-card)}
 .pl-credit .pl-credit-source:hover{border-color:currentColor}
 /* Links for the address change. Backups are exported on the old origin, never sent to the server. */
-.pl-migration { margin: .85rem 0 1.1rem; padding: .9rem 1rem; border: 1px solid var(--pl-line, #d5aa69); border-radius: 1.1rem; color: var(--pl-text, inherit); background: color-mix(in srgb, #d8a85a 11%, transparent); font-size: .87rem; line-height: 1.48; }
-.pl-migration strong { font-weight: 750; }
-.pl-migration p { margin: .32rem 0 .65rem; }
-.pl-migration div { display: flex; flex-wrap: wrap; gap: .55rem .75rem; }
-.pl-migration a, .pl-migration button { display: inline-flex; align-items: center; min-height: 39px; padding: .34rem .75rem; border-radius: .65rem; border: 1px solid currentColor; font-size: .8rem; font-weight: 660; }
-.pl-credit .pl-credit-recovery { flex: 0 0 100%; text-align: center; text-decoration: underline; text-underline-offset: 3px; }
