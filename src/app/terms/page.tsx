@@ -1,3 +1,4 @@
 import Link from "next/link";
-export const metadata={title:"Conditions d’utilisation"};
+import { pageMetadata } from "@/lib/site-seo";
+export const metadata = pageMetadata("/terms", "Conditions d’utilisation", "Les conditions de Pi Links, carnet indépendant d’alias et de QR codes qui ne réalise aucun paiement.");
 export default function Terms(){return <main className="pl-legal"><Link href="/">← Retour au carnet</Link><h1>Conditions d’utilisation</h1><p>Pi Links est un carnet indépendant qui n’est affilié ni à la BCEAO ni aux établissements cités. L’application ne détient pas de fonds et n’exécute aucun transfert.</p><p>Vérifiez le bénéficiaire et le montant dans l’application de votre opérateur avant chaque paiement. Ne partagez que les alias et les QR que vous souhaitez communiquer.</p><p>Gardez le fichier de sauvegarde et sa phrase secrète séparément pour pouvoir restaurer votre carnet.</p><Link href="/privacy">Confidentialité</Link></main>}
