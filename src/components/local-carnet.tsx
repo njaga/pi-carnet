@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useCallback, useEffect, useRef, useState, type FormEvent } from "react";
-import { Archive, ArrowDownToLine, ArrowUpFromLine, BookUser, Camera, Check, BellRing, ShieldCheck, CircleHelp, Copy, Edit3, ImagePlus, LockKeyhole, Plus, Search, Settings2, Share2, Star, Trash2, Wallet, X } from "lucide-react";
+import { Archive, ArrowDownToLine, ArrowUpFromLine, BookUser, Camera, Check, BellRing, ShieldCheck, CircleHelp, Copy, Edit3, Github, ImagePlus, LockKeyhole, Plus, Search, Settings2, Share2, Star, Trash2, Wallet, X } from "lucide-react";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import { LocalScanner, readQrFile } from "@/components/local-scanner";
 import { MAX_BACKUP_BYTES, MAX_CODES, decryptBackup, deleteCode, clearCodes, encryptBackup, listCodes, mergeCodes, saveCode, type LocalCode } from "@/lib/local-vault";
@@ -359,6 +359,12 @@ export function LocalCarnet() {
         </>}
         <aside className="pl-disclaimer"><CircleHelp size={17} aria-hidden="true"/><p><strong>PI CARNET n’effectue aucun paiement.</strong> Vérifiez toujours le bénéficiaire dans l’application de votre opérateur avant de valider.</p></aside>
       </main>
+      <footer className="pl-credit">
+        <span>Développé par <a href="https://ndiagandiaye.com">Ndiaga</a></span>
+        <a className="pl-credit-source" href="https://github.com/njaga/pi-links" aria-label="Code source de PI CARNET sur GitHub">
+          <Github size={16} aria-hidden="true"/>
+        </a>
+      </footer>
       <nav className="pl-nav" aria-label="Navigation principale"><div>
         <button type="button" aria-current={view === "own" ? "page" : undefined} onClick={() => navigate("own")}><Wallet size={19}/> Mes codes</button>
         <button type="button" aria-current={view === "contact" ? "page" : undefined} onClick={() => navigate("contact")}><BookUser size={19}/> Carnet</button>

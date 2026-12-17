@@ -478,3 +478,10 @@ html[data-pl-theme="dark"]{--pl-field:#30251d;--pl-field-border:#6b513b;--pl-fie
   html:has(.pl-app){scroll-behavior:auto}
   .pl-app *, .pl-dialog *{scroll-behavior:auto}
 }
+
+/* Discreet attribution above the persistent lower navigation. */
+.pl-credit{display:flex;justify-content:center;align-items:center;gap:.35rem;flex-wrap:wrap;margin:.05rem auto .65rem;padding-inline:1rem;color:var(--pl-muted);font-size:.75rem;line-height:1.4}
+.pl-credit a{color:var(--pl-text);border-radius:.35rem}
+.pl-credit span a{font-weight:700;text-decoration:underline;text-underline-offset:.18em}
+.pl-credit .pl-credit-source{width:2rem;height:2rem;display:inline-grid;place-items:center;border:1px solid var(--pl-border);background:var(--pl-card)}
+.pl-credit .pl-credit-source:hover{border-color:currentColor}
