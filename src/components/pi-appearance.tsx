@@ -100,10 +100,7 @@ export function CodeFields({country,provider,providerId,tag,favorite,onCountry,o
   </>;
 }
 export function ThemeControls({choice,onChange}:{choice:Theme;onChange:(mode:Theme)=>void}){
-  return <section className="pl-card pl-setting pl-theme-setting"><span className="pl-setting-icon"><Sun size={22}/></span><div><h2>Apparence</h2><p>Le thème choisi reste sur cet appareil.</p><div className="pl-theme-options" role="group" aria-label="Thème de Pi Links">
+  return <section className="pl-card pl-setting pl-theme-setting"><span className="pl-setting-icon"><Sun size={22}/></span><div><h2>Apparence</h2><p>Le thème choisi reste sur cet appareil.</p><div className="pl-theme-options" role="group" aria-label="Thème de PI CARNET">
     <button type="button" aria-pressed={choice==="light"} onClick={()=>onChange("light")}><Sun size={17}/> Clair</button><button type="button" aria-pressed={choice==="dark"} onClick={()=>onChange("dark")}><Moon size={17}/> Sombre</button><button type="button" aria-pressed={choice==="system"} onClick={()=>onChange("system")}><Monitor size={17}/> Système</button>
   </div></div></section>;
 }
-
-
-

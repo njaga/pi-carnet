@@ -1,8 +1,8 @@
-# Pi Links
+# PI CARNET (anciennement Pi Links)
 
-[Ouvrir Pi Links](https://pi-links.ndiagandiaye.com/) · Carnet de codes de paiement et de QR pour le Sénégal et l’UEMOA.
+[Ouvrir PI CARNET](https://pi-links.ndiagandiaye.com/) · Carnet de codes de paiement et de QR pour le Sénégal et l’UEMOA.
 
-Pi Links fonctionne **sans compte**. Les alias, contacts et images QR restent dans le navigateur de l’appareil. Pour changer de téléphone, exportez une sauvegarde chiffrée `.pilinks`, puis importez-la sur le nouvel appareil avec votre phrase secrète.
+PI CARNET fonctionne **sans compte**. Les alias, contacts et images QR restent dans le navigateur de l’appareil. Pour changer de téléphone, exportez une sauvegarde chiffrée `.pilinks`, puis importez-la sur le nouvel appareil avec votre phrase secrète.
 
 ## Fonctionnalités
 
@@ -13,7 +13,7 @@ Pi Links fonctionne **sans compte**. Les alias, contacts et images QR restent da
 - Exporter, importer ou supprimer les données locales. L’effacement ne supprime pas les fichiers de sauvegarde déjà exportés.
 - Activer un rappel d’export toutes les semaines, toutes les deux semaines ou tous les mois, sur un navigateur compatible. Les transitions GSAP respectent la préférence de réduction des animations.
 
-Les notifications sont facultatives : le serveur ne reçoit que la souscription technique et la cadence, pas les données du carnet. Pi Links ne traite aucun paiement et n’est pas affilié à la BCEAO. Vérifiez le bénéficiaire dans votre application de paiement. Les marques et logos tiers ne sont pas couverts par la licence MIT ; leurs sources sont indiquées dans [le catalogue des visuels](public/institutions/sources.json).
+Les notifications sont facultatives : le serveur ne reçoit que la souscription technique et la cadence, pas les données du carnet. PI CARNET ne traite aucun paiement et n’est pas affilié à la BCEAO. Vérifiez le bénéficiaire dans votre application de paiement. Les marques et logos tiers ne sont pas couverts par la licence MIT ; leurs sources sont indiquées dans [le catalogue des visuels](public/institutions/sources.json).
 
 ## Développement
 

@@ -4,7 +4,7 @@ export const metadata = pageMetadata("/", appTitle, appDescription);
 const schema = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
-  name: "Pi Links",
+  name: "PI CARNET",
   url: siteUrl + "/",
   description: appDescription,
   image: new URL(shareImage.url, siteUrl).href,

@@ -37,7 +37,7 @@ export async function POST(req:Request){
       });
     }catch(e){if(e instanceof Error&&/unique|constraint/i.test(e.message))throw new ApiError(409,"Ce compte ou cet identifiant est déjà enregistré.");throw e}
     try{
-      await sendTransactionalEmail(email,"Validez votre adresse e-mail Pi-links",appUrl(`/verify?token=${raw}`),"Vérifier mon adresse e-mail");
+      await sendTransactionalEmail(email,"Validez votre adresse e-mail PI CARNET",appUrl(`/verify?token=${raw}`),"Vérifier mon adresse e-mail");
     }catch{
       // Do not leave a stranded, unverified account if mail delivery fails.
       await db.transaction(async tx=>{await tx.delete(emailVerifications).where(eq(emailVerifications.userId,userId));await tx.delete(users).where(eq(users.id,userId));});

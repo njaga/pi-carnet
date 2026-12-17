@@ -120,7 +120,7 @@ function openVault(): Promise<IDBDatabase> {
     if (typeof indexedDB === 'undefined') return reject(new Error('Stockage local indisponible sur ce navigateur.'))
     const request = indexedDB.open('pi-links-local-vault', 1)
     request.onupgradeneeded = () => request.result.createObjectStore(STORE, { keyPath: 'id' })
-    request.onblocked = () => reject(new Error('Fermez les autres onglets Pi Links puis réessayez.'))
+    request.onblocked = () => reject(new Error('Fermez les autres onglets PI CARNET puis réessayez.'))
     request.onerror = () => reject(request.error)
     request.onsuccess = () => {
       const db = request.result
@@ -252,4 +252,3 @@ export async function decryptBackup(raw: string, pass: string): Promise<LocalCod
 export async function clearCodes(): Promise<void> {
   return transaction('readwrite',(store,result)=>{store.clear();result()});
 }
-

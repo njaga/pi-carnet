@@ -1,23 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Pi Links">
-  <defs>
-    <mask id="ink-gap" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64">
-      <rect width="64" height="64" fill="white"/>
-      <path d="M46 23H35a8 8 0 0 0-6.93 4" fill="none" stroke="black" stroke-width="9.2" stroke-linecap="round"/>
-    </mask>
-    <mask id="gold-gap" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64">
-      <rect width="64" height="64" fill="white"/>
-      <path d="M19 34h10.5a8 8 0 0 0 5.15-1.88" fill="none" stroke="black" stroke-width="9.2" stroke-linecap="round"/>
-    </mask>
-  </defs>
-  <rect x="1" y="1" width="62" height="62" rx="15" fill="#FFF2D7" stroke="#F4D99E" stroke-width="1.5"/>
-  <g transform="translate(0 -1)" fill="none" stroke-width="5.6">
-    <g stroke="#512C16">
-      <path d="M20.5 34v12q0 5-4.5 5.8" stroke-linecap="round"/>
-      <path d="M29.5 18H20a8 8 0 0 0 0 16h9.5a8 8 0 0 0 0-16Z" mask="url(#ink-gap)"/>
-    </g>
-    <g stroke="#B36D06">
-      <path d="M43.5 39v7q0 5 4.5 5.8" stroke-linecap="round"/>
-      <path d="M35 23h9a8 8 0 0 1 0 16h-9a8 8 0 0 1 0-16Z" mask="url(#gold-gap)"/>
-    </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="PI CARNET">
+  <rect x="1" y="1" width="62" height="62" rx="16" fill="#FFF2D8" stroke="#E8CB94" stroke-width="1"/>
+  <g fill="none" stroke="#512C16" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10.7 24.7c2.1-5.9 10.6-9.2 21.3-3.4 10.7-5.8 19.2-2.5 21.3 3.4" stroke-width="4.6"/>
+    <path d="M17.7 20v17.2c0 5.9-1.4 8.2-4.8 8.4M46.3 20v17.2c0 5.9 1.4 8.2 4.8 8.4" stroke-width="4.9"/>
+    <path d="M13.3 45.8c3.2 2.4 9.2-6 18.7.5 9.5-6.5 15.5 1.9 18.7-.5" stroke-width="3.4"/>
+    <path d="M32 22.1v23.5" stroke-width="1.9"/>
   </g>
+  <path d="M45 18c1.7.3 3.1.8 4.4 1.5v9.6c0 .3-.4.5-.7.2l-1.5-1.4-1.5 1.4c-.3.3-.7.1-.7-.2z" fill="#BB7819"/>
 </svg>

@@ -48,7 +48,7 @@ function PublicMiniCard(){
 }
 
 export function LandingMockup(){
-  return <div className="relative mx-auto w-full max-w-[1120px]" aria-label="Aperçu illustratif de Pi-links sur ordinateur et mobile">
+  return <div className="relative mx-auto w-full max-w-[1120px]" aria-label="Aperçu illustratif de PI CARNET sur ordinateur et mobile">
     {/* Responsive application mockup: desktop-sized product UI, not a stock illustration. */}
     <div className="relative overflow-hidden rounded-[18px] border border-[#e3ddd1] bg-[#fcfaf6] shadow-[0_30px_90px_rgba(60,40,17,.17)] sm:rounded-[24px]">
       <div className="flex h-10 items-center gap-3 border-b border-[#eee8dd] bg-[#f4f0e9] px-4">

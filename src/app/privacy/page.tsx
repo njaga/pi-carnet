@@ -2,14 +2,14 @@ import Link from "next/link";
 import { LegalDocument, type LegalSection } from "@/components/legal-document";
 import { pageMetadata } from "@/lib/site-seo";
 
-const description = "Ce que Pi Links garde sur votre appareil, ce que le serveur reçoit et comment vous pouvez garder la main sur vos données.";
+const description = "Ce que PI CARNET garde sur votre appareil, ce que le serveur reçoit et comment vous pouvez garder la main sur vos données.";
 export const metadata = pageMetadata("/privacy", "Politique de confidentialité", description);
 
 const sections: LegalSection[] = [
   {
     id: "carnet-local", title: "Votre carnet reste sur l’appareil",
     content: <>
-      <p>Pi Links est édité par Ndiaga Ndiaye. Le carnet actuel fonctionne sans inscription. Les alias, intitulés, étiquettes, favoris, contacts, établissements et images QR que vous enregistrez restent dans le stockage de votre navigateur, sur l’appareil utilisé. Pi Links ne les reçoit pas et ne les synchronise pas entre appareils.</p>
+      <p>PI CARNET est édité par Ndiaga Ndiaye. Le carnet actuel fonctionne sans inscription. Les alias, intitulés, étiquettes, favoris, contacts, établissements et images QR que vous enregistrez restent dans le stockage de votre navigateur, sur l’appareil utilisé. PI CARNET ne les reçoit pas et ne les synchronise pas entre appareils.</p>
       <p>Vos préférences, comme le thème ou le réglage du verrouillage, sont aussi conservées localement. Le stockage dépend du navigateur : un changement de navigateur, la navigation privée ou l’effacement des données du site peut rendre votre carnet inaccessible.</p>
     </>,
   },
@@ -17,21 +17,21 @@ const sections: LegalSection[] = [
     id: "camera-partage", title: "Caméra, import et partage",
     content: <>
       <p>La caméra n’est demandée que si vous ouvrez le scanner. Vous pouvez refuser et importer une image ou saisir un alias à la main. La lecture de l’image se fait sur l’appareil ; le scanner n’utilise ni le microphone ni votre position.</p>
-      <p>Si vous copiez un alias, il passe dans le presse-papiers de l’appareil. Si vous partagez un code, l’application ou le destinataire que vous choisissez peut en conserver une copie. Pi Links ne peut pas rappeler une image ou un alias déjà transmis.</p>
+      <p>Si vous copiez un alias, il passe dans le presse-papiers de l’appareil. Si vous partagez un code, l’application ou le destinataire que vous choisissez peut en conserver une copie. PI CARNET ne peut pas rappeler une image ou un alias déjà transmis.</p>
     </>,
   },
   {
     id: "verrouillage-sauvegardes", title: "Verrouillage et sauvegardes",
     content: <>
       <p>Le code secret masque l’accès au carnet dans l’interface. Il ne chiffre pas le stockage local : gardez aussi votre téléphone ou votre ordinateur verrouillé, surtout si vous partagez l’appareil.</p>
-      <p>Les fichiers de sauvegarde <strong>.pilinks</strong>, eux, sont chiffrés avec la phrase secrète que vous choisissez. Le fichier et la phrase secrète ne sont pas envoyés à Pi Links. Gardez-les séparément : il n’est pas possible de restaurer un fichier chiffré sans sa phrase secrète.</p>
+      <p>Les fichiers de sauvegarde <strong>.pilinks</strong>, eux, sont chiffrés avec la phrase secrète que vous choisissez. Le fichier et la phrase secrète ne sont pas envoyés à PI CARNET. Gardez-les séparément : il n’est pas possible de restaurer un fichier chiffré sans sa phrase secrète.</p>
     </>,
   },
   {
     id: "rappels", title: "Rappels d’export facultatifs",
     content: <>
       <p>Si vous autorisez les notifications et activez les rappels, le serveur conserve une souscription technique (adresse du service push et clés), la fréquence choisie, la date du prochain rappel et des informations de suivi de l’envoi. Cela sert à envoyer un rappel générique par le service de notifications de votre navigateur, sans alias, QR, contact ni nom.</p>
-      <p>Désactivez les rappels dans <strong>Réglages</strong> pour demander le retrait de la souscription serveur. Vous pouvez aussi révoquer l’autorisation dans le navigateur. Si vous changez d’appareil ou effacez les données du site, désactivez d’abord les rappels dans Pi Links si vous le pouvez. Les souscriptions sans modification depuis 180 jours sont supprimées.</p>
+      <p>Désactivez les rappels dans <strong>Réglages</strong> pour demander le retrait de la souscription serveur. Vous pouvez aussi révoquer l’autorisation dans le navigateur. Si vous changez d’appareil ou effacez les données du site, désactivez d’abord les rappels dans PI CARNET si vous le pouvez. Les souscriptions sans modification depuis 180 jours sont supprimées.</p>
     </>,
   },
   {
@@ -47,7 +47,7 @@ const sections: LegalSection[] = [
       <ul>
         <li><strong>Transférer :</strong> exportez votre sauvegarde, conservez sa phrase secrète puis importez-la sur le nouvel appareil.</li>
         <li><strong>Effacer :</strong> utilisez <strong>Tout supprimer</strong> dans Réglages pour vider le carnet local. Les fichiers exportés, les partages et les données sur d’autres appareils ne sont pas effacés.</li>
-        <li><strong>Récupérer :</strong> Pi Links ne peut ni reconstituer un carnet perdu ni récupérer votre phrase secrète. Une sauvegarde existante est le seul moyen prévu de restaurer le carnet.</li>
+        <li><strong>Récupérer :</strong> PI CARNET ne peut ni reconstituer un carnet perdu ni récupérer votre phrase secrète. Une sauvegarde existante est le seul moyen prévu de restaurer le carnet.</li>
       </ul>
     </>,
   },

@@ -2,9 +2,9 @@
 
 Pour signaler un problème, contactez **contact@ndiagandiaye.com** sans inclure de code de paiement, image QR, mot de passe, jeton ni donnée personnelle dans une issue publique.
 
-- Le carnet ne se synchronise pas. Les scans et les sauvegardes chiffrées sont traités sur l’appareil. Conservez votre phrase secrète : elle ne peut pas être récupérée par Pi Links.
+- Le carnet ne se synchronise pas. Les scans et les sauvegardes chiffrées sont traités sur l’appareil. Conservez votre phrase secrète : elle ne peut pas être récupérée par PI CARNET.
 - Ne réactivez pas les inscriptions de l’ancienne version sans configurer la validation d’e-mail et les protections anti-abus. Les variables de cette version sont documentées dans `.env.example`.
-- Les QR importés ne sont pas authentifiés par Pi Links. Vérifiez le bénéficiaire dans votre application de paiement.
+- Les QR importés ne sont pas authentifiés par PI CARNET. Vérifiez le bénéficiaire dans votre application de paiement.
 
 ## Rappels push (facultatifs)
 

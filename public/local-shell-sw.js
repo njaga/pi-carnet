@@ -1,5 +1,5 @@
 /* Local interface only. No private records, files, or API responses are cached here. */
-const CACHE = "pi-links-local-shell-v9";
+const CACHE = "pi-links-local-shell-v10";
 self.addEventListener("install", event => {
   event.waitUntil(self.skipWaiting());
 });
@@ -44,7 +44,7 @@ self.addEventListener("fetch", event => {
       }
       return live;
     } catch {
-      return (await cache.match(url.pathname)) || new Response("Reconnectez-vous pour ouvrir Pi Links.", { status: 503, headers: { "Content-Type": "text/plain; charset=utf-8" } });
+      return (await cache.match(url.pathname)) || new Response("Reconnectez-vous pour ouvrir PI CARNET.", { status: 503, headers: { "Content-Type": "text/plain; charset=utf-8" } });
     }
   })());
 });
@@ -53,7 +53,7 @@ self.addEventListener("push",event=>{
   let data;
   try{data=event.data?.json();}catch{return;}
   if(data?.kind!=="export-reminder")return;
-  event.waitUntil(self.registration.showNotification("Pi Links · Rappel d’export",{body:"Pensez à sauvegarder votre carnet.",icon:"/icon-192.png",tag:"pi-links-export",data:{url:"/?vue=reglages"}}));
+  event.waitUntil(self.registration.showNotification("PI CARNET · Rappel d’export",{body:"Pensez à sauvegarder votre carnet.",icon:"/icon-192.png",tag:"pi-links-export",data:{url:"/?vue=reglages"}}));
 });
 self.addEventListener("notificationclick",event=>{
   if(event.notification.tag!=="pi-links-export")return;
@@ -66,4 +66,3 @@ self.addEventListener("notificationclick",event=>{
     await self.clients.openWindow(url);
   })());
 });
-

@@ -16,7 +16,7 @@ export async function sendTransactionalEmail(to:string,subject:string,url:string
     method:"POST",
     headers:{"Authorization":`Bearer ${apiKey}`,"Content-Type":"application/json"},
     body:JSON.stringify({from,to:[to],subject,
-      html:`<div style="font-family:Arial,sans-serif;color:#2f2118;max-width:560px;margin:auto"><h1>Pi-links</h1><p>Vous avez demandé une action sur votre compte Pi-links.</p><p><a href="${safeUrl}" style="display:inline-block;background:#5f3413;color:#fff;border-radius:10px;padding:14px 20px;text-decoration:none">${action}</a></p><p>Ce lien expire sous 60 minutes. Si vous n’êtes pas à l’origine de cette demande, ignorez ce message.</p><p style="font-size:12px;color:#7c6b5e">Pi-links est indépendant des établissements financiers et de la BCEAO.</p></div>`})
+      html:`<div style="font-family:Arial,sans-serif;color:#2f2118;max-width:560px;margin:auto"><h1>PI CARNET</h1><p>Vous avez demandé une action sur votre compte PI CARNET.</p><p><a href="${safeUrl}" style="display:inline-block;background:#5f3413;color:#fff;border-radius:10px;padding:14px 20px;text-decoration:none">${action}</a></p><p>Ce lien expire sous 60 minutes. Si vous n’êtes pas à l’origine de cette demande, ignorez ce message.</p><p style="font-size:12px;color:#7c6b5e">PI CARNET est indépendant des établissements financiers et de la BCEAO.</p></div>`})
   });
   if(!response.ok)throw new Error("Le service d'envoi d'e-mails a rejeté la demande.");
 }

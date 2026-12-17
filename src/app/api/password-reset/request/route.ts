@@ -19,7 +19,7 @@ export async function POST(request:Request){
         await tx.delete(passwordResets).where(eq(passwordResets.userId,user.id));
         await tx.insert(passwordResets).values({tokenHash,userId:user.id,expiresAt:Date.now()+60*60_000});
       });
-      try{await sendTransactionalEmail(email,"Réinitialisez votre mot de passe Pi-links",appUrl(`/reset-password?token=${raw}`),"Réinitialiser mon mot de passe")}
+      try{await sendTransactionalEmail(email,"Réinitialisez votre mot de passe PI CARNET",appUrl(`/reset-password?token=${raw}`),"Réinitialiser mon mot de passe")}
       catch{await db.delete(passwordResets).where(eq(passwordResets.tokenHash,tokenHash));}
     }
     return Response.json({ok:true},{headers:{"Cache-Control":"no-store"}});

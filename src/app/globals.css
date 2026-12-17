@@ -100,7 +100,7 @@ button { cursor: pointer; }
   .page-container { padding-inline: 32px; }
 }
 
-/* Pi-links public homepage */
+/* PI CARNET public homepage */
 .pi-home{--pi-ink:#2d261c;--pi-muted:#62584d;--pi-paper:#f9f6ef;--pi-line:#e6ddcd;--pi-gold:#f3c351;isolation:isolate;background:var(--pi-paper);color:var(--pi-ink);min-height:100dvh}
 .pi-wrap{width:min(100% - 2.5rem,70rem);margin-inline:auto}
 .pi-hero{background:#f0e9db;border-block:1px solid var(--pi-line)}

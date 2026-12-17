@@ -272,7 +272,7 @@ export function LocalCarnet() {
         if(push)void updateReminder(days).catch(()=>{});
         setNotice("Sauvegarde téléchargée. Gardez le fichier et votre phrase secrète séparément.");
       } else {
-        if (!file || file.size > MAX_BACKUP_BYTES) throw new Error("Choisissez un fichier de sauvegarde Pi Links valide.");
+        if (!file || file.size > MAX_BACKUP_BYTES) throw new Error("Choisissez un fichier de sauvegarde PI CARNET valide.");
         const records = await decryptBackup(await file.text(), password);
         if(!access.current)return; const result = await mergeCodes(records);
         await refresh();
@@ -315,7 +315,7 @@ export function LocalCarnet() {
   if(gate && guard)return <Gate verifier={guard} onOpen={enter}/>;
   return (
     <div className="pl-app">
-      <header className="pl-top"><div><Image src="/icon.svg?v=3" alt="" width={40} height={40} priority unoptimized/><strong>Pi Links</strong></div><span><ShieldCheck size={15} aria-hidden="true"/> Sur cet appareil</span></header>
+      <header className="pl-top"><div><Image src="/icon.svg?v=4" alt="" width={40} height={40} priority unoptimized/><strong>PI CARNET</strong></div><span><ShieldCheck size={15} aria-hidden="true"/> Sur cet appareil</span></header>
       <main ref={motionScope} className="pl-main" id="contenu">
         <header className="pl-heading">
           <div><p>Carnet de paiement</p><h1>{view === "own" ? "Mes codes" : view === "contact" ? "Mon carnet" : "Réglages"}</h1></div>
@@ -324,7 +324,7 @@ export function LocalCarnet() {
         {!dialog && feedback}
         {ready&&codes.length>0&&reminderDue(days,lastExport,now)&&<div className="pl-remind pl-card"><span className="pl-setting-icon"><BellRing size={21}/></span><div><strong>Il est temps de sauvegarder vos codes</strong><p>Exportez le carnet pour le récupérer sur un autre téléphone.</p></div><div className="pl-actions"><button type="button" onClick={()=>preBackup("export")}>Exporter</button></div></div>}
         {view === "settings" ? <><ThemeControls choice={theme} onChange={chooseTheme}/>
-          <section className="pl-card pl-setting"><Archive size={23} aria-hidden="true"/><div><h2>Sauvegarde et transfert</h2><p>Sur l’ancien téléphone, exportez un fichier chiffré. Sur le nouveau, importez-le avec la même phrase secrète.</p><div className="pl-actions"><button type="button" disabled={!ready || !codes.length} onClick={() => preBackup("export")}><ArrowDownToLine size={17}/> Exporter</button><button type="button" className="pl-outline" disabled={!ready} onClick={() => preBackup("import")}><ArrowUpFromLine size={17}/> Importer</button></div><p className="pl-install-note">Sur iPhone, faites un export avant d&rsquo;ajouter Pi Links à l&rsquo;écran d&rsquo;accueil. Si le carnet de l&rsquo;app installée est vide, importez-y votre sauvegarde.</p></div></section>
+          <section className="pl-card pl-setting"><Archive size={23} aria-hidden="true"/><div><h2>Sauvegarde et transfert</h2><p>Sur l’ancien téléphone, exportez un fichier chiffré. Sur le nouveau, importez-le avec la même phrase secrète.</p><div className="pl-actions"><button type="button" disabled={!ready || !codes.length} onClick={() => preBackup("export")}><ArrowDownToLine size={17}/> Exporter</button><button type="button" className="pl-outline" disabled={!ready} onClick={() => preBackup("import")}><ArrowUpFromLine size={17}/> Importer</button></div><p className="pl-install-note">Sur iPhone, faites un export avant d&rsquo;ajouter PI CARNET à l&rsquo;écran d&rsquo;accueil. Si le carnet de l&rsquo;app installée est vide, importez-y votre sauvegarde.</p></div></section>
           <LocalControls guard={guard} ready={ready} count={codes.length} busy={busy} onGuard={persistGuard} onLock={sendLock} onWipe={wipe} onExport={()=>preBackup("export")} days={days} onDays={chooseDays} push={push} onPush={configurePush} pushAvailable={pushAvailable}/><section className="pl-card pl-setting"><LockKeyhole size={23} aria-hidden="true"/><div><h2>Données sur cet appareil</h2><p>Pas de compte, ni de synchronisation. Effacer les données du navigateur peut vider le carnet. Conservez une sauvegarde hors de ce téléphone.</p><p className="pl-links"><a href="/privacy">Confidentialité</a> · <a href="/terms">Conditions</a></p></div></section>
         </> : <>
           <p className="pl-intro">{view === "own" ? "Vos alias et QR codes, prêts à copier ou à montrer." : "Les codes de vos proches ou des marchands, conservés à part."}</p>
@@ -357,7 +357,7 @@ export function LocalCarnet() {
               </li>)}</ul>}
           </>}
         </>}
-        <aside className="pl-disclaimer"><CircleHelp size={17} aria-hidden="true"/><p><strong>Pi Links n’effectue aucun paiement.</strong> Vérifiez toujours le bénéficiaire dans l’application de votre opérateur avant de valider.</p></aside>
+        <aside className="pl-disclaimer"><CircleHelp size={17} aria-hidden="true"/><p><strong>PI CARNET n’effectue aucun paiement.</strong> Vérifiez toujours le bénéficiaire dans l’application de votre opérateur avant de valider.</p></aside>
       </main>
       <nav className="pl-nav" aria-label="Navigation principale"><div>
         <button type="button" aria-current={view === "own" ? "page" : undefined} onClick={() => navigate("own")}><Wallet size={19}/> Mes codes</button>
@@ -398,7 +398,7 @@ export function LocalCarnet() {
       <Dialog open={Boolean(backup)} onOpenChange={open => { if (!open && !busy) { setBackup(null); setPassword(""); setFile(null); } }}>
         <DialogContent className="pl-dialog">
           <DialogTitle>{backup === "export" ? "Exporter la sauvegarde" : "Importer une sauvegarde"}</DialogTitle>
-          <DialogDescription>{backup === "export" ? "La phrase secrète protège le fichier. Pi Links ne peut pas la récupérer." : "L’import ajoute les codes manquants sans écraser ceux de cet appareil."}</DialogDescription>
+          <DialogDescription>{backup === "export" ? "La phrase secrète protège le fichier. PI CARNET ne peut pas la récupérer." : "L’import ajoute les codes manquants sans écraser ceux de cet appareil."}</DialogDescription>
           {feedback}
           <form className="pl-form" onSubmit={runBackup}>
             {backup === "import" && <div><input ref={restoreInput} type="file" hidden accept=".pilinks,.json,application/json" aria-label="Fichier de sauvegarde" onChange={e => setFile(e.target.files?.[0] || null)}/><button type="button" className="pl-outline" onClick={() => restoreInput.current?.click()}><Archive size={17}/> Choisir le fichier</button>{file && <p className="pl-file">{file.name}</p>}</div>}
@@ -428,7 +428,3 @@ export function LocalCarnet() {
     </div>
   );
 }
-
-
-
-

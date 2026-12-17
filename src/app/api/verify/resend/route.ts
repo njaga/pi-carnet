@@ -20,7 +20,7 @@ export async function POST(request:Request){
         await tx.delete(emailVerifications).where(eq(emailVerifications.userId,account.id));
         await tx.insert(emailVerifications).values({tokenHash,userId:account.id,expiresAt:Date.now()+60*60_000});
       });
-      try{await sendTransactionalEmail(email,"Validez votre adresse e-mail Pi-links",appUrl(`/verify?token=${raw}`),"Vérifier mon adresse e-mail")}
+      try{await sendTransactionalEmail(email,"Validez votre adresse e-mail PI CARNET",appUrl(`/verify?token=${raw}`),"Vérifier mon adresse e-mail")}
       catch{await db.delete(emailVerifications).where(eq(emailVerifications.tokenHash,tokenHash));}
     }
     return Response.json({ok:true},{headers:{"Cache-Control":"no-store"}});
