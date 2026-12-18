@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="88" viewBox="0 0 88 88" role="img" aria-label="PI CARNET : carte QR dorée">
+  <defs>
+    <radialGradient id="tile" cx=".48" cy=".35" r=".75"><stop stop-color="#55402A"/><stop offset="1" stop-color="#2E1D13"/></radialGradient>
+    <linearGradient id="card" x2="1" y2="1"><stop stop-color="#FFD978"/><stop offset="1" stop-color="#F2BC55"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="86" height="86" rx="21" fill="url(#tile)" stroke="#634530" stroke-width="1.4"/>
+  <g transform="translate(0 10)">
+    <rect x="11" y="8" width="65" height="53" rx="14" transform="rotate(-8 43.5 34.5)" fill="#F0B054" fill-opacity=".10" stroke="#D99A4B" stroke-opacity=".48" stroke-dasharray="2.75 3.5"/>
+    <g transform="rotate(8 44 34)">
+      <rect x="17" y="17" width="55" height="39" rx="10" fill="#28150C" opacity=".32"/>
+      <rect x="17" y="15" width="55" height="39" rx="10" fill="url(#card)"/>
+      <rect x="17.5" y="15.5" width="54" height="38" rx="9.5" fill="none" stroke="#FFEDBC"/>
+      <rect x="24" y="22" width="24" height="24" rx="5" fill="#FFEBBC"/>
+      <path d="M29 27h5v5h-5zm9 0h5v5h-5zm-9 9h5v5h-5z" fill="#523418"/>
+      <path d="M38 36h2v2h-2zm3 3h2v2h-2z" fill="#82602F"/>
+      <path d="M53 28h12m-12 6h9m-9 6h7" fill="none" stroke="#62401C" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,1034 @@
+{
+  "source": "https://www.bceao.int/sites/default/files/inline-files/Liste%20des%20participants_PI-SPI_30_sept_2026_0.pdf",
+  "asOf": "2026-09-30",
+  "items": [
+    {
+      "id": "bf-acep",
+      "name": "ACEP",
+      "country": "BF"
+    },
+    {
+      "id": "ci-afg-bank",
+      "name": "AFG BANK",
+      "country": "CI"
+    },
+    {
+      "id": "ml-afg-bank",
+      "name": "AFG BANK",
+      "country": "ML",
+      "logo": "/institutions/afg-ml.webp"
+    },
+    {
+      "id": "sn-african-financial-agent",
+      "name": "AfRICAN FINANCIAL AGENT",
+      "country": "SN"
+    },
+    {
+      "id": "tg-african-lease-togo",
+      "name": "AFRICAN LEASE TOGO",
+      "country": "TG",
+      "logo": "/institutions/african-lease.webp"
+    },
+    {
+      "id": "ci-afrika-banque",
+      "name": "AFRIKA BANQUE",
+      "country": "CI"
+    },
+    {
+      "id": "sn-afrika-banque",
+      "name": "AFRIKA BANQUE",
+      "country": "SN"
+    },
+    {
+      "id": "ci-afriland-first-bank",
+      "name": "AFRILAND FIRST BANK",
+      "country": "CI",
+      "logo": "/institutions/afriland.webp"
+    },
+    {
+      "id": "ne-airtel-money-niger",
+      "name": "AIRTEL MONEY NIGER",
+      "country": "NE"
+    },
+    {
+      "id": "sn-algerian-bank-of-senegal-abs-bank",
+      "name": "ALGERIAN BANK OF SÉNÉGAL (ABS BANK)",
+      "country": "SN",
+      "logo": "/institutions/abs.webp"
+    },
+    {
+      "id": "gw-banco-da-africa-ocidental",
+      "name": "BANCO DA AFRICA OCIDENTAL",
+      "country": "GW",
+      "logo": "/institutions/bao.webp"
+    },
+    {
+      "id": "bj-bange-bank",
+      "name": "BANGE BANK",
+      "country": "BJ",
+      "logo": "/institutions/bange.webp"
+    },
+    {
+      "id": "ml-bank-of-africa",
+      "name": "BANK OF AFRICA",
+      "country": "ML",
+      "logo": "/institutions/boa-ml.webp"
+    },
+    {
+      "id": "bf-banque-agricole-du-faso",
+      "name": "BANQUE AGRICOLE DU FASO",
+      "country": "BF",
+      "logo": "/institutions/baf.webp"
+    },
+    {
+      "id": "ne-banque-agricole-du-niger",
+      "name": "BANQUE AGRICOLE DU NIGER",
+      "country": "NE",
+      "logo": "/institutions/bagri.webp"
+    },
+    {
+      "id": "bf-banque-atlantique",
+      "name": "BANQUE ATLANTIQUE",
+      "country": "BF",
+      "logo": "/institutions/atlantique.webp"
+    },
+    {
+      "id": "bj-banque-atlantique",
+      "name": "BANQUE ATLANTIQUE",
+      "country": "BJ",
+      "logo": "/institutions/atlantique.webp"
+    },
+    {
+      "id": "ci-banque-atlantique",
+      "name": "BANQUE ATLANTIQUE",
+      "country": "CI",
+      "logo": "/institutions/atlantique.webp"
+    },
+    {
+      "id": "gw-banque-atlantique",
+      "name": "BANQUE ATLANTIQUE",
+      "country": "GW",
+      "logo": "/institutions/atlantique.webp"
+    },
+    {
+      "id": "ml-banque-atlantique",
+      "name": "BANQUE ATLANTIQUE",
+      "country": "ML",
+      "logo": "/institutions/atlantique.webp"
+    },
+    {
+      "id": "ne-banque-atlantique",
+      "name": "BANQUE ATLANTIQUE",
+      "country": "NE",
+      "logo": "/institutions/atlantique.webp"
+    },
+    {
+      "id": "sn-banque-atlantique",
+      "name": "BANQUE ATLANTIQUE",
+      "country": "SN",
+      "logo": "/institutions/atlantique.webp"
+    },
+    {
+      "id": "tg-banque-atlantique",
+      "name": "BANQUE ATLANTIQUE",
+      "country": "TG",
+      "logo": "/institutions/atlantique.webp"
+    },
+    {
+      "id": "bf-banque-commerciale-du-burkina",
+      "name": "BANQUE COMMERCIALE DU BURKINA",
+      "country": "BF"
+    },
+    {
+      "id": "ml-banque-commerciale-du-sahel",
+      "name": "BANQUE COMMERCIALE DU SAHEL",
+      "country": "ML",
+      "logo": "/institutions/bcs-ml.webp"
+    },
+    {
+      "id": "ne-banque-de-l-habitat-du-niger",
+      "name": "BANQUE DE L'HABITAT DU NIGER",
+      "country": "NE",
+      "logo": "/institutions/bhn.webp"
+    },
+    {
+      "id": "sn-banque-de-l-habitat-du-senegal",
+      "name": "BANQUE DE L’HABITAT DU SENEGAL",
+      "country": "SN",
+      "logo": "/institutions/bhs.webp"
+    },
+    {
+      "id": "bf-banque-de-l-union-burkina-faso",
+      "name": "BANQUE DE L'UNION BURKINA FASO",
+      "country": "BF"
+    },
+    {
+      "id": "sn-banque-islamique-du-senegal",
+      "name": "BANQUE ISLAMIQUE DU SÉNÉGAL",
+      "country": "SN",
+      "logo": "/institutions/bis.webp"
+    },
+    {
+      "id": "bf-banque-postale-du-burkina-faso",
+      "name": "BANQUE POSTALE DU BURKINA FASO",
+      "country": "BF"
+    },
+    {
+      "id": "bf-baobab",
+      "name": "BAOBAB",
+      "country": "BF",
+      "logo": "/institutions/baobab.webp"
+    },
+    {
+      "id": "ci-baobab",
+      "name": "BAOBAB",
+      "country": "CI",
+      "logo": "/institutions/baobab.webp"
+    },
+    {
+      "id": "ml-baobab",
+      "name": "BAOBAB",
+      "country": "ML",
+      "logo": "/institutions/baobab.webp"
+    },
+    {
+      "id": "sn-baobab",
+      "name": "BAOBAB",
+      "country": "SN",
+      "logo": "/institutions/baobab.webp"
+    },
+    {
+      "id": "ml-bci",
+      "name": "BCI",
+      "country": "ML",
+      "logo": "/institutions/bci-ml.webp"
+    },
+    {
+      "id": "sn-bci-senegal",
+      "name": "BCI SENEGAL",
+      "country": "SN",
+      "logo": "/institutions/bci-sn.webp"
+    },
+    {
+      "id": "ml-bdm",
+      "name": "BDM",
+      "country": "ML",
+      "logo": "/institutions/bdm.webp"
+    },
+    {
+      "id": "sn-bdm-senegal",
+      "name": "BDM SENEGAL",
+      "country": "SN",
+      "logo": "/institutions/bdm.webp"
+    },
+    {
+      "id": "tg-bdm-togo",
+      "name": "BDM TOGO",
+      "country": "TG",
+      "logo": "/institutions/bdm.webp"
+    },
+    {
+      "id": "ci-bdu",
+      "name": "BDU",
+      "country": "CI",
+      "logo": "/institutions/bdu-ci.webp"
+    },
+    {
+      "id": "gw-bdu",
+      "name": "BDU",
+      "country": "GW",
+      "logo": "/institutions/bdu-gw.webp"
+    },
+    {
+      "id": "bj-bgfibank",
+      "name": "BGFIBANK",
+      "country": "BJ",
+      "logo": "/institutions/bgfi.webp"
+    },
+    {
+      "id": "ci-bgfibank",
+      "name": "BGFIBANK",
+      "country": "CI",
+      "logo": "/institutions/bgfi.webp"
+    },
+    {
+      "id": "sn-bgfibank",
+      "name": "BGFIBANK",
+      "country": "SN",
+      "logo": "/institutions/bgfi.webp"
+    },
+    {
+      "id": "ci-bhci",
+      "name": "BHCI",
+      "country": "CI",
+      "logo": "/institutions/bhci.webp"
+    },
+    {
+      "id": "ne-bia",
+      "name": "BIA",
+      "country": "NE",
+      "logo": "/institutions/bia-ne.webp"
+    },
+    {
+      "id": "tg-bia",
+      "name": "BIA",
+      "country": "TG",
+      "logo": "/institutions/bia-tg.webp"
+    },
+    {
+      "id": "ci-bicici",
+      "name": "BICICI",
+      "country": "CI",
+      "logo": "/institutions/bicici.webp"
+    },
+    {
+      "id": "bj-biic",
+      "name": "BIIC",
+      "country": "BJ",
+      "logo": "/institutions/biic.webp"
+    },
+    {
+      "id": "ml-bim",
+      "name": "BIM",
+      "country": "ML",
+      "logo": "/institutions/bim.webp"
+    },
+    {
+      "id": "sn-bimao",
+      "name": "BIMAO",
+      "country": "SN",
+      "logo": "/institutions/bimao.webp"
+    },
+    {
+      "id": "ci-bms",
+      "name": "BMS",
+      "country": "CI",
+      "logo": "/institutions/bms-ci.webp"
+    },
+    {
+      "id": "ml-bms",
+      "name": "BMS",
+      "country": "ML",
+      "logo": "/institutions/bms-ml.webp"
+    },
+    {
+      "id": "ml-bnda",
+      "name": "BNDA",
+      "country": "ML",
+      "logo": "/institutions/bnda.webp"
+    },
+    {
+      "id": "sn-bnde",
+      "name": "BNDE",
+      "country": "SN",
+      "logo": "/institutions/bnde.webp"
+    },
+    {
+      "id": "ci-bni",
+      "name": "BNI",
+      "country": "CI",
+      "logo": "/institutions/bni.webp"
+    },
+    {
+      "id": "bf-boa",
+      "name": "BOA",
+      "country": "BF",
+      "logo": "/institutions/boa.webp"
+    },
+    {
+      "id": "bj-boa",
+      "name": "BOA",
+      "country": "BJ",
+      "logo": "/institutions/boa.webp"
+    },
+    {
+      "id": "ci-boa",
+      "name": "BOA",
+      "country": "CI",
+      "logo": "/institutions/boa.webp"
+    },
+    {
+      "id": "ne-boa",
+      "name": "BOA",
+      "country": "NE",
+      "logo": "/institutions/boa.webp"
+    },
+    {
+      "id": "sn-boa",
+      "name": "BOA",
+      "country": "SN",
+      "logo": "/institutions/boa.webp"
+    },
+    {
+      "id": "tg-boa",
+      "name": "BOA",
+      "country": "TG",
+      "logo": "/institutions/boa.webp"
+    },
+    {
+      "id": "ci-bridge-bank",
+      "name": "BRIDGE BANK",
+      "country": "CI",
+      "logo": "/institutions/bridge.webp"
+    },
+    {
+      "id": "sn-bridge-bank",
+      "name": "BRIDGE BANK",
+      "country": "SN",
+      "logo": "/institutions/bridge.webp"
+    },
+    {
+      "id": "bf-bsic",
+      "name": "BSIC",
+      "country": "BF",
+      "logo": "/institutions/bsic.webp"
+    },
+    {
+      "id": "bj-bsic",
+      "name": "BSIC",
+      "country": "BJ",
+      "logo": "/institutions/bsic.webp"
+    },
+    {
+      "id": "ci-bsic",
+      "name": "BSIC",
+      "country": "CI",
+      "logo": "/institutions/bsic.webp"
+    },
+    {
+      "id": "ml-bsic",
+      "name": "BSIC",
+      "country": "ML",
+      "logo": "/institutions/bsic.webp"
+    },
+    {
+      "id": "ne-bsic",
+      "name": "BSIC",
+      "country": "NE",
+      "logo": "/institutions/bsic.webp"
+    },
+    {
+      "id": "sn-bsic",
+      "name": "BSIC",
+      "country": "SN",
+      "logo": "/institutions/bsic.webp"
+    },
+    {
+      "id": "tg-bsic",
+      "name": "BSIC",
+      "country": "TG",
+      "logo": "/institutions/bsic.webp"
+    },
+    {
+      "id": "ne-cbao",
+      "name": "CBAO",
+      "country": "NE",
+      "logo": "/institutions/cbao.webp"
+    },
+    {
+      "id": "bf-cbao-groupe-attijariwafa-bank",
+      "name": "CBAO, GROUPE ATTIJARIWAFA BANK",
+      "country": "BF",
+      "logo": "/institutions/cbao.webp"
+    },
+    {
+      "id": "bj-cbao-groupe-attijariwafa-bank",
+      "name": "CBAO, GROUPE ATTIJARIWAFA BANK",
+      "country": "BJ",
+      "logo": "/institutions/cbao.webp"
+    },
+    {
+      "id": "sn-cbao-groupe-attijariwafa-bank",
+      "name": "CBAO, GROUPE ATTIJARIWAFA BANK",
+      "country": "SN",
+      "logo": "/institutions/cbao.webp"
+    },
+    {
+      "id": "bf-cofina",
+      "name": "COFINA",
+      "country": "BF",
+      "logo": "/institutions/cofina.webp"
+    },
+    {
+      "id": "ci-cofina",
+      "name": "COFINA",
+      "country": "CI",
+      "logo": "/institutions/cofina.webp"
+    },
+    {
+      "id": "ml-cofina",
+      "name": "COFINA",
+      "country": "ML",
+      "logo": "/institutions/cofina.webp"
+    },
+    {
+      "id": "sn-cofina",
+      "name": "COFINA",
+      "country": "SN",
+      "logo": "/institutions/cofina.webp"
+    },
+    {
+      "id": "tg-cofina",
+      "name": "COFINA",
+      "country": "TG",
+      "logo": "/institutions/cofina.webp"
+    },
+    {
+      "id": "ci-connekt4",
+      "name": "CONNEKT4",
+      "country": "CI"
+    },
+    {
+      "id": "bf-coris-bank",
+      "name": "CORIS BANK",
+      "country": "BF",
+      "logo": "/institutions/coris.webp"
+    },
+    {
+      "id": "bj-coris-bank",
+      "name": "CORIS BANK",
+      "country": "BJ",
+      "logo": "/institutions/coris.webp"
+    },
+    {
+      "id": "ci-coris-bank",
+      "name": "CORIS BANK",
+      "country": "CI",
+      "logo": "/institutions/coris.webp"
+    },
+    {
+      "id": "gw-coris-bank",
+      "name": "CORIS BANK",
+      "country": "GW",
+      "logo": "/institutions/coris.webp"
+    },
+    {
+      "id": "ml-coris-bank",
+      "name": "CORIS BANK",
+      "country": "ML",
+      "logo": "/institutions/coris.webp"
+    },
+    {
+      "id": "ne-coris-bank",
+      "name": "CORIS BANK",
+      "country": "NE",
+      "logo": "/institutions/coris.webp"
+    },
+    {
+      "id": "sn-coris-bank",
+      "name": "CORIS BANK",
+      "country": "SN",
+      "logo": "/institutions/coris.webp"
+    },
+    {
+      "id": "tg-coris-bank",
+      "name": "CORIS BANK",
+      "country": "TG",
+      "logo": "/institutions/coris.webp"
+    },
+    {
+      "id": "sn-credit-du-senegal",
+      "name": "CREDIT DU SENEGAL",
+      "country": "SN",
+      "logo": "/institutions/credit-senegal.webp"
+    },
+    {
+      "id": "sn-credit-international",
+      "name": "CREDIT INTERNATIONAL",
+      "country": "SN",
+      "logo": "/institutions/credit-intl.webp"
+    },
+    {
+      "id": "ci-djamo",
+      "name": "DJAMO",
+      "country": "CI",
+      "logo": "/institutions/djamo.webp"
+    },
+    {
+      "id": "sn-djamo-sn",
+      "name": "DJAMO SN",
+      "country": "SN",
+      "logo": "/institutions/djamo.webp"
+    },
+    {
+      "id": "bf-ecobank",
+      "name": "ECOBANK",
+      "country": "BF",
+      "logo": "/institutions/ecobank.webp"
+    },
+    {
+      "id": "bj-ecobank",
+      "name": "ECOBANK",
+      "country": "BJ",
+      "logo": "/institutions/ecobank.webp"
+    },
+    {
+      "id": "ci-ecobank",
+      "name": "ECOBANK",
+      "country": "CI",
+      "logo": "/institutions/ecobank.webp"
+    },
+    {
+      "id": "gw-ecobank",
+      "name": "ECOBANK",
+      "country": "GW",
+      "logo": "/institutions/ecobank.webp"
+    },
+    {
+      "id": "ml-ecobank",
+      "name": "ECOBANK",
+      "country": "ML",
+      "logo": "/institutions/ecobank.webp"
+    },
+    {
+      "id": "ne-ecobank",
+      "name": "ECOBANK",
+      "country": "NE",
+      "logo": "/institutions/ecobank.webp"
+    },
+    {
+      "id": "sn-ecobank",
+      "name": "ECOBANK",
+      "country": "SN",
+      "logo": "/institutions/ecobank.webp"
+    },
+    {
+      "id": "tg-ecobank",
+      "name": "ECOBANK",
+      "country": "TG",
+      "logo": "/institutions/ecobank.webp"
+    },
+    {
+      "id": "sn-fbnbank",
+      "name": "FBNBANK",
+      "country": "SN"
+    },
+    {
+      "id": "ci-finelle",
+      "name": "FINELLE",
+      "country": "CI"
+    },
+    {
+      "id": "ci-guaranty-trust-bank",
+      "name": "GUARANTY TRUST BANK",
+      "country": "CI",
+      "logo": "/institutions/gtbank.webp"
+    },
+    {
+      "id": "ne-i-futur",
+      "name": "i-FUTUR",
+      "country": "NE",
+      "logo": "/institutions/ifutur.webp"
+    },
+    {
+      "id": "bf-international-business-bank-burkina",
+      "name": "INTERNATIONAL BUSINESS BANK BURKINA",
+      "country": "BF",
+      "logo": "/institutions/ib-bf.webp"
+    },
+    {
+      "id": "tg-international-business-bank-togo",
+      "name": "INTERNATIONAL BUSINESS BANK TOGO",
+      "country": "TG"
+    },
+    {
+      "id": "bj-julaya",
+      "name": "JULAYA",
+      "country": "BJ",
+      "logo": "/institutions/julaya.webp"
+    },
+    {
+      "id": "ci-julaya",
+      "name": "JULAYA",
+      "country": "CI",
+      "logo": "/institutions/julaya.webp"
+    },
+    {
+      "id": "sn-julaya",
+      "name": "JULAYA",
+      "country": "SN",
+      "logo": "/institutions/julaya.webp"
+    },
+    {
+      "id": "sn-la-banque-agricole-du-senegal",
+      "name": "LA BANQUE AGRICOLE DU SÉNÉGAL",
+      "country": "SN",
+      "logo": "/institutions/lba-gim.webp"
+    },
+    {
+      "id": "sn-la-banque-outarde",
+      "name": "LA BANQUE OUTARDE",
+      "country": "SN",
+      "logo": "/institutions/outarde.webp"
+    },
+    {
+      "id": "ci-mansa-bank",
+      "name": "MANSA BANK",
+      "country": "CI",
+      "logo": "/institutions/mansa.webp"
+    },
+    {
+      "id": "sn-mikaty",
+      "name": "MIKATY",
+      "country": "SN",
+      "logo": "/institutions/mikaty.webp"
+    },
+    {
+      "id": "tg-mixx-togo",
+      "name": "MIXX TOGO",
+      "country": "TG",
+      "logo": "/institutions/mixx-tg.webp"
+    },
+    {
+      "id": "sn-mobile-cash-sa-mixx-senegal",
+      "name": "MOBILE CASH SA (MIXX SÉNÉGAL)",
+      "country": "SN",
+      "logo": "/institutions/mixx.webp"
+    },
+    {
+      "id": "bj-moov-money",
+      "name": "MOOV MONEY",
+      "country": "BJ",
+      "logo": "/institutions/moov-bj.webp"
+    },
+    {
+      "id": "ci-moov-money",
+      "name": "MOOV MONEY",
+      "country": "CI",
+      "logo": "/institutions/moov.webp"
+    },
+    {
+      "id": "ml-moov-money",
+      "name": "MOOV MONEY",
+      "country": "ML",
+      "logo": "/institutions/moov-ml.webp"
+    },
+    {
+      "id": "tg-moov-money",
+      "name": "MOOV MONEY",
+      "country": "TG"
+    },
+    {
+      "id": "bj-mtn",
+      "name": "MTN",
+      "country": "BJ",
+      "logo": "/institutions/mtn.webp"
+    },
+    {
+      "id": "ci-mtn-money",
+      "name": "MTN MONEY",
+      "country": "CI",
+      "logo": "/institutions/mtn.webp"
+    },
+    {
+      "id": "bj-nsia-banque",
+      "name": "NSIA BANQUE",
+      "country": "BJ",
+      "logo": "/institutions/nsia.webp"
+    },
+    {
+      "id": "ci-nsia-banque",
+      "name": "NSIA BANQUE",
+      "country": "CI",
+      "logo": "/institutions/nsia.webp"
+    },
+    {
+      "id": "sn-nsia-banque",
+      "name": "NSIA BANQUE",
+      "country": "SN",
+      "logo": "/institutions/nsia.webp"
+    },
+    {
+      "id": "tg-nsia-banque",
+      "name": "NSIA BANQUE",
+      "country": "TG",
+      "logo": "/institutions/nsia.webp"
+    },
+    {
+      "id": "bf-orabank",
+      "name": "ORABANK",
+      "country": "BF",
+      "logo": "/institutions/orabank.webp"
+    },
+    {
+      "id": "bj-orabank",
+      "name": "ORABANK",
+      "country": "BJ",
+      "logo": "/institutions/orabank.webp"
+    },
+    {
+      "id": "ci-orabank",
+      "name": "ORABANK",
+      "country": "CI",
+      "logo": "/institutions/orabank.webp"
+    },
+    {
+      "id": "gw-orabank",
+      "name": "ORABANK",
+      "country": "GW",
+      "logo": "/institutions/orabank.webp"
+    },
+    {
+      "id": "ml-orabank",
+      "name": "ORABANK",
+      "country": "ML",
+      "logo": "/institutions/orabank.webp"
+    },
+    {
+      "id": "ne-orabank",
+      "name": "ORABANK",
+      "country": "NE",
+      "logo": "/institutions/orabank.webp"
+    },
+    {
+      "id": "sn-orabank",
+      "name": "ORABANK",
+      "country": "SN",
+      "logo": "/institutions/orabank.webp"
+    },
+    {
+      "id": "tg-orabank",
+      "name": "ORABANK",
+      "country": "TG",
+      "logo": "/institutions/orabank.webp"
+    },
+    {
+      "id": "ci-orange-bank-africa",
+      "name": "ORANGE BANK AFRICA",
+      "country": "CI",
+      "logo": "/institutions/orange-bank.webp"
+    },
+    {
+      "id": "sn-orange-bank-africa",
+      "name": "ORANGE BANK AFRICA",
+      "country": "SN",
+      "logo": "/institutions/orange-bank.webp"
+    },
+    {
+      "id": "sn-orange-finances-mobiles",
+      "name": "ORANGE FINANCES MOBILES",
+      "country": "SN",
+      "logo": "/institutions/orange-money.webp"
+    },
+    {
+      "id": "ml-orange-finances-mobiles-mali",
+      "name": "ORANGE FINANCES MOBILES MALI",
+      "country": "ML",
+      "logo": "/institutions/orange-afr.webp"
+    },
+    {
+      "id": "ci-orange-money",
+      "name": "ORANGE MONEY",
+      "country": "CI",
+      "logo": "/institutions/orange-afr.webp"
+    },
+    {
+      "id": "bf-orange-money-burkina",
+      "name": "ORANGE MONEY BURKINA",
+      "country": "BF",
+      "logo": "/institutions/orange-afr.webp"
+    },
+    {
+      "id": "gw-orange-money-guinee-bissau",
+      "name": "ORANGE MONEY GUINEE-BISSAU",
+      "country": "GW",
+      "logo": "/institutions/orange-afr.webp"
+    },
+    {
+      "id": "ci-paymetrust",
+      "name": "PAYMETRUST",
+      "country": "CI"
+    },
+    {
+      "id": "bj-pebco-bethesda",
+      "name": "PEBCO BETHESDA",
+      "country": "BJ",
+      "logo": "/institutions/pebco.webp"
+    },
+    {
+      "id": "sn-quick-pay",
+      "name": "QUICK PAY",
+      "country": "SN"
+    },
+    {
+      "id": "ml-sama-money",
+      "name": "SAMA MONEY",
+      "country": "ML",
+      "logo": "/institutions/sama.webp"
+    },
+    {
+      "id": "sn-samir-money",
+      "name": "SAMIR MONEY",
+      "country": "SN",
+      "logo": "/institutions/samir.webp"
+    },
+    {
+      "id": "sn-sesapay",
+      "name": "SESAPAY",
+      "country": "SN",
+      "logo": "/institutions/sesapay.webp"
+    },
+    {
+      "id": "ci-sib",
+      "name": "SIB",
+      "country": "CI",
+      "logo": "/institutions/sib.webp"
+    },
+    {
+      "id": "bf-societe-generale",
+      "name": "SOCIETE GENERALE",
+      "country": "BF"
+    },
+    {
+      "id": "bj-societe-generale",
+      "name": "SOCIETE GENERALE",
+      "country": "BJ",
+      "logo": "/institutions/sg-bj.webp"
+    },
+    {
+      "id": "ci-societe-generale-cote-d-ivoire",
+      "name": "SOCIETE GENERALE COTE D’IVOIRE",
+      "country": "CI",
+      "logo": "/institutions/sg-ci.webp"
+    },
+    {
+      "id": "sn-societe-generale-senegal",
+      "name": "SOCIETE GENERALE SENEGAL",
+      "country": "SN",
+      "logo": "/institutions/sg-senegal.webp"
+    },
+    {
+      "id": "tg-societe-interafricaine-de-banque",
+      "name": "SOCIETE INTERAFRICAINE DE BANQUE",
+      "country": "TG",
+      "logo": "/institutions/siab.webp"
+    },
+    {
+      "id": "ne-societe-nigerienne-de-banque",
+      "name": "SOCIETE NIGERIENNE DE BANQUE",
+      "country": "NE",
+      "logo": "/institutions/sonibank.webp"
+    },
+    {
+      "id": "bj-sonibank",
+      "name": "SONIBANK",
+      "country": "BJ",
+      "logo": "/institutions/sonibank.webp"
+    },
+    {
+      "id": "ci-standard-chartered-bank",
+      "name": "STANDARD CHARTERED BANK",
+      "country": "CI",
+      "logo": "/institutions/standard-chartered.webp"
+    },
+    {
+      "id": "tg-sunu-bank",
+      "name": "SUNU BANK",
+      "country": "TG",
+      "logo": "/institutions/sunu-tg.webp"
+    },
+    {
+      "id": "sn-sunu-bank-ex-bicis",
+      "name": "SUNU BANK (ex BICIS)",
+      "country": "SN",
+      "logo": "/institutions/sunu-sn.webp"
+    },
+    {
+      "id": "ci-sycapay",
+      "name": "SYCAPAY",
+      "country": "CI"
+    },
+    {
+      "id": "ci-touchpoint-financial-services",
+      "name": "TOUCHPOINT FINANCIAL SERVICES",
+      "country": "CI"
+    },
+    {
+      "id": "sn-touchpoint-financial-services",
+      "name": "TOUCHPOINT FINANCIAL SERVICES",
+      "country": "SN"
+    },
+    {
+      "id": "bf-uba",
+      "name": "UBA",
+      "country": "BF",
+      "logo": "/institutions/uba.webp"
+    },
+    {
+      "id": "bj-uba",
+      "name": "UBA",
+      "country": "BJ",
+      "logo": "/institutions/uba.webp"
+    },
+    {
+      "id": "ci-uba",
+      "name": "UBA",
+      "country": "CI",
+      "logo": "/institutions/uba.webp"
+    },
+    {
+      "id": "ml-uba",
+      "name": "UBA",
+      "country": "ML",
+      "logo": "/institutions/uba.webp"
+    },
+    {
+      "id": "sn-uba",
+      "name": "UBA",
+      "country": "SN",
+      "logo": "/institutions/uba.webp"
+    },
+    {
+      "id": "sn-um-acep",
+      "name": "UM-ACEP",
+      "country": "SN",
+      "logo": "/institutions/acep-sn.webp"
+    },
+    {
+      "id": "sn-um-pamecas",
+      "name": "UM-PAMECAS",
+      "country": "SN",
+      "logo": "/institutions/pamecas.webp"
+    },
+    {
+      "id": "tg-union-togolaise-de-banque",
+      "name": "UNION TOGOLAISE DE BANQUE",
+      "country": "TG",
+      "logo": "/institutions/utb.webp"
+    },
+    {
+      "id": "ci-versus-bank-cote-d-ivoire",
+      "name": "VERSUS BANK COTE D’IVOIRE",
+      "country": "CI",
+      "logo": "/institutions/versus-ci.webp"
+    },
+    {
+      "id": "sn-versus-finances-tech",
+      "name": "VERSUS FINANCES TECH",
+      "country": "SN"
+    },
+    {
+      "id": "bf-vista-bank",
+      "name": "VISTA BANK",
+      "country": "BF"
+    },
+    {
+      "id": "ci-wave-cote-d-ivoire",
+      "name": "WAVE CÔTE D’IVOIRE",
+      "country": "CI",
+      "logo": "/institutions/wave.webp"
+    },
+    {
+      "id": "sn-wave-digital-finance",
+      "name": "WAVE DIGITAL FINANCE",
+      "country": "SN",
+      "logo": "/institutions/wave.webp"
+    },
+    {
+      "id": "bf-wendkuni-bank-international",
+      "name": "WENDKUNI BANK INTERNATIONAL",
+      "country": "BF",
+      "logo": "/institutions/wendkuni.webp"
+    }
+  ]
+}
