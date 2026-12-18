@@ -26,7 +26,7 @@ npm ci
 npm run dev
 ```
 
-Le carnet est disponible sur http://localhost:3000 sans configuration de base de données ni compte. Les routes de l’ancienne version à comptes restent dans le code pour compatibilité ; les écrans de connexion et d’inscription redirigent vers le carnet.
+Le carnet est disponible sur http://localhost:3000 sans configuration de base de données ni compte. Les anciens liens de connexion renvoient vers le carnet.
 
 ```bash
 npm test
